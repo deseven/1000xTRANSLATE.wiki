@@ -1,0 +1,1 @@
+Here's a place for some various notes and tutorials, not directly related to the localization.
